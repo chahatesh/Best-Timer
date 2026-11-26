@@ -1,0 +1,155 @@
+
+body {
+    background: black;
+    font-family: Arial, sans-serif;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: white;
+}
+
+/* Background stars */
+
+.star {
+    position: fixed;
+    background: white;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Main timer */
+
+.timer {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    color: white;
+    margin: 25px 0;
+}
+
+/* Circular progress bar */
+
+.circle {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: conic-gradient(#438aff 360deg, #222 0deg);
+    display: grid;
+    place-items: center;
+    margin: 0 auto;
+}
+
+.inner {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    background: black;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+#clock {
+    font-size: 55px;
+    font-weight: normal;
+    font-variant-numeric: tabular-nums;
+    margin: 0;
+}
+
+/* Timer settings */
+
+.settings {
+    margin: 25px 0 15px;
+}
+
+input {
+    width: 60px;
+    padding: 10px;
+    background: #151515;
+    color: white;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 18px;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    appearance: textfield;
+}
+
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+    appearance: none;
+    margin: 0;
+}
+
+/* Control buttons */
+
+button {
+    background: #222;
+    color: white;
+    border: 1px solid #333;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #333;
+}
+
+/* Mode selector */
+
+.modes {
+    display: flex;
+    background: #151515;
+    padding: 4px;
+    border: 1px solid #292929;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.modes button {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #999;
+}
+
+.modes button.active {
+    background: #303030;
+    color: white;
+}
+
+.modes button:hover {
+    color: white;
+}
+
+/* Pomodoro phase */
+
+#phase {
+    position: absolute;
+    top: 45px;
+    margin: 0;
+    color: #aaa;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+#phase:empty {
+    display: none;
+}
+
+/* Keyboard focus */
+
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid #438aff;
+    outline-offset: 3px;
+}
+
+[hidden] {
+    display: none !important;
+}
